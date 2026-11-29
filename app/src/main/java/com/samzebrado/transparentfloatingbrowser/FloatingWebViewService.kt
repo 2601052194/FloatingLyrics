@@ -641,7 +641,7 @@ class FloatingWebViewService : Service() {
 
         controlBubbleView?.let { view ->
             try {
-                if (view.isAttachedToWindow) windowManager?.removeViewImmediate(view)
+                if (view.isAttachedToWindow) windowManager?.removeViewImmediate(view) else Unit
             } catch (e: Exception) {
                 Log.w(TAG, "Failed to remove control bubble", e)
             }
