@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Local SDK / IDE
+local.properties
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Android build outputs
+*.apk
+*.ap_
+*.aab
+captures/
+
+# Keep releases in repo
+!releases/*.apk
+
+# Signing keys
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Logs
+*.log
+
+# Screenshots
+screenshots/
