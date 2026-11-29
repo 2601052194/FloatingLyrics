@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">透明悬浮歌词</string>
+    <string name="default_url">http://192.168.0.3:9863/lyric</string>
+    <string name="default_url_display">默认网址</string>
+
+    <string name="btn_check_permission">检查权限</string>
+    <string name="btn_start_service">启动悬浮窗</string>
+    <string name="btn_stop_service">停止悬浮窗</string>
+
+    <string name="permission_denied">需要悬浮窗权限</string>
+    <string name="service_started">悬浮浏览器已启动</string>
+    <string name="service_stopped">悬浮浏览器已停止</string>
+    <string name="permission_already_granted">权限已授予</string>
+
+    <string name="url_hint">输入网址</string>
+    <string name="handle_size_label">手柄大小（仅编辑模式）</string>
+
+    <string name="mode_edit">编辑</string>
+    <string name="mode_display">显示</string>
+
+    <string name="toast_overlay_failed">无法显示悬浮窗</string>
+    <string name="toast_url_empty">网址为空，使用默认网址</string>
+
+    <string name="lang_switch">中文</string>
+    <string name="lang_switch_chinese">EN</string>
+
+    <string name="url_input_label">网址</string>
+    <string name="control_button_size_label">控制按钮大小（下次启动生效）</string>
+    <string name="toast_restart_overlay_to_apply">大小将在重启悬浮窗后生效</string>
+    <string name="view_mode_alpha_label">View 模式透明度</string>
+    <string name="toast_view_alpha_apply_next_view_mode">透明度会在下次切换到 View 模式时生效</string>
+    <string name="enable_zoom">启用网页双指缩放</string>
+    <string name="transparent_colors_label">透明色（逗号分隔）</string>
+    <string name="transparent_colors_hint">#000000, #FFFFFF, #CCCCCC</string>
+    <string name="toast_transparent_colors_apply">透明色设置会在重启悬浮窗后生效</string>
+    <string name="btn_restore_edit">恢复编辑模式</string>
+    <string name="notification_display">歌词显示中 · 控制按钮已隐藏</string>
+    <string name="notification_edit">编辑模式 · 可调整窗口</string>
+    <string name="start_first">请先启动悬浮窗</string>
+</resources>

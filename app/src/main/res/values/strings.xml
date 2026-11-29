@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Floating Lyrics Browser</string>
+    <string name="default_url">http://192.168.0.3:9863/lyric</string>
+    <string name="default_url_display">Default URL</string>
+
+    <string name="btn_check_permission">Check Permission</string>
+    <string name="btn_start_service">Start Service</string>
+    <string name="btn_stop_service">Stop Service</string>
+
+    <string name="permission_denied">Overlay permission is required</string>
+    <string name="service_started">Floating browser started</string>
+    <string name="service_stopped">Floating browser stopped</string>
+    <string name="permission_already_granted">Permission already granted</string>
+
+    <string name="url_hint">Enter URL</string>
+    <string name="handle_size_label">Handle Size (Edit mode only)</string>
+
+    <string name="mode_edit">EDIT</string>
+    <string name="mode_display">VIEW</string>
+
+    <string name="toast_overlay_failed">Failed to show overlay</string>
+    <string name="toast_url_empty">URL is empty, using default</string>
+
+    <string name="lang_switch">EN</string>
+    <string name="lang_switch_chinese">中文</string>
+
+    <string name="url_input_label">URL</string>
+    <string name="control_button_size_label">Control Button Size (applies on next start)</string>
+    <string name="toast_restart_overlay_to_apply">Size will apply when you restart the overlay</string>
+    <string name="view_mode_alpha_label">View mode opacity</string>
+    <string name="toast_view_alpha_apply_next_view_mode">Opacity will apply next time you switch to View mode</string>
+    <string name="enable_zoom">Enable webpage pinch zoom</string>
+    <string name="transparent_colors_label">Transparent colors (comma separated)</string>
+    <string name="transparent_colors_hint">#000000, #FFFFFF, #CCCCCC</string>
+    <string name="toast_transparent_colors_apply">Transparent colors apply after restarting the floating window</string>
+    <string name="btn_restore_edit">Restore edit mode</string>
+    <string name="notification_display">Lyrics only · controls hidden</string>
+    <string name="notification_edit">Edit mode · adjust the window</string>
+    <string name="start_first">Start the floating window first</string>
+</resources>
